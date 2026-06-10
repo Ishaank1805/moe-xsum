@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moe-xsum"
+version = "1.0.0"
+description = "Sparse Mixture-of-Experts transformer for extreme summarization on XSum, with load-balancing, hash/top-k routing, GQA and LoRA-expert bonuses."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Ishaan Karan" }]
+license = { text = "MIT" }
+dependencies = [
+  "torch>=2.2",
+  "transformers>=4.40",
+  "datasets>=2.18",
+  "huggingface-hub>=0.23",
+  "peft>=0.10",
+  "accelerate>=0.30",
+  "sentencepiece>=0.2",
+  "bitsandbytes>=0.43",
+  "rouge-score>=0.1.2",
+  "bert-score>=0.3.13",
+  "nltk>=3.8",
+  "summac>=0.0.3",
+  "matplotlib>=3.7",
+  "seaborn>=0.13",
+  "numpy>=1.26",
+  "pandas>=2.0",
+  "tqdm>=4.66",
+]
+
+[project.urls]
+Homepage = "https://github.com/Ishaank1805/moe-xsum"
+
+[tool.setuptools.packages.find]
+where = ["src"]
